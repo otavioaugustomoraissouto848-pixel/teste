@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Minha Loja</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #0b0f1a;
+  color: #fff;
+}
+
+/* TOPO */
+header {
+  background: #111827;
+  padding: 15px;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+  color: #8b5cf6;
+}
+
+header p {
+  color: #9ca3af;
+}
+
+/* CONTAINER */
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* GRID */
+.produtos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+/* CARD */
+.card {
+  background: #111827;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 0 15px #000;
+}
+
+.card img {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+}
+
+.card .info {
+  padding: 15px;
+}
+
+.card h2 {
+  margin: 0;
+  font-size: 18px;
+  color: #a78bfa;
+}
+
+.card p {
+  font-size: 14px;
+  color: #9ca3af;
+  margin: 10px 0;
+}
+
+.preco {
+  font-size: 20px;
+  color: #22c55e;
+  font-weight: bold;
+}
+
+.botao {
+  display: block;
+  text-align: center;
+  background: #8b5cf6;
+  color: #fff;
+  padding: 12px;
+  margin-top: 10px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.botao:hover {
+  background: #7c3aed;
+}
+
+/* RODAPÉ */
+footer {
+  text-align: center;
+  padding: 15px;
+  color: #6b7280;
+  font-size: 13px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Minha Loja</h1>
+  <p>Produtos digitais • Pagamento rápido</p>
+</header>
+
+<div class="container">
+  <div class="produtos">
+
+    <!-- PRODUTO 1 -->
+    <div class="card">
+      <img src="produto1.jpg">
+      <div class="info">
+        <h2>Nome do Produto</h2>
+        <p>Descrição curta do produto</p>
+        <div class="preco">R$ 19,90</div>
+        <a class="botao" href="pagamento.html">Comprar</a>
+      </div>
+    </div>
+
+    <!-- PRODUTO 2 -->
+    <div class="card">
+      <img src="produto2.jpg">
+      <div class="info">
+        <h2>Outro Produto</h2>
+        <p>Descrição do produto</p>
+        <div class="preco">R$ 29,90</div>
+        <a class="botao" href="pagamento.html">Comprar</a>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<footer>
+© 2026 • Todos os direitos reservados
+</footer>
+
+</body>
+</html>
